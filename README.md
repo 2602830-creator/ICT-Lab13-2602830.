@@ -1,9 +1,6 @@
-# ICT Lab 13 - GitHub Practical
+## What I Learned
 
-Name: Muhammad Rohan
-
-Student ID: 2602830
-
-Subject: ICT
-
-Topic: Introduction to Version Control
+I learned how to use Git and GitHub.
+I learned how to initialize a repository,
+stage files, create commits, and push
+changes to GitHub.
